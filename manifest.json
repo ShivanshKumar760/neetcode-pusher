@@ -3,7 +3,7 @@
   "name": "NeetCode GitHub Pusher",
   "version": "1.0.0",
   "description": "Automatically push your NeetCode solutions to GitHub",
-  "permissions": ["storage", "tabs"],
+  "permissions": ["storage", "tabs", "clipboardRead", "clipboardWrite"],
   "host_permissions": ["https://neetcode.io/*", "https://api.github.com/*"],
   "background": {
     "service_worker": "background.js"
